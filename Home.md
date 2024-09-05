@@ -5,7 +5,7 @@ Structure on this one will most likely be a little different as time goes on. I'
 # Learning Path
 ## Offensive Pentesting
 ### Getting started
-<I already completed this section so I would need to loopback for completions sake.>
+I already completed this section so I would need to loopback for completions sake.
 ### Advanced Exploitation
 #### HackPark
 ### Buffer Overflow Exploitation
