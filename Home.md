@@ -7,7 +7,7 @@ Structure on this one will most likely be a little different as time goes on. I'
 ### Getting started
 I already completed this section so I would need to loopback for completions sake.
 ### Advanced Exploitation
-#### HackPark
+[HackPark](https://github.com/Welshie-Sec/TryHackMe/wiki/HackPark)
 ### Buffer Overflow Exploitation
 ### Active Directory
 ### Extra Credit?
